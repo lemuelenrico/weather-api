@@ -686,3 +686,6 @@
 2026-12-17 03:59:53,169 - __main__ - INFO - Weather pipeline started
 2026-12-17 03:59:53,377 - __main__ - INFO - Weather record extracted: {'api_latitude': 14.024605, 'api_longitude': 121.60369, 'timezone': 'GMT', 'observation_time': '2026-12-17T03:45', 'temperature_c': 26.3, 'windspeed_kmh': 16.1, 'winddirection_deg': 29, 'is_day': 1, 'weathercode': 53}
 2026-12-17 03:59:54,480 - __main__ - INFO - Weather record inserted into Neon successfully
+2026-12-18 03:22:00,710 - __main__ - INFO - Weather pipeline started
+2026-12-18 03:22:00,800 - __main__ - INFO - Weather record extracted: {'api_latitude': 14.024605, 'api_longitude': 121.60369, 'timezone': 'GMT', 'observation_time': '2026-12-18T03:15', 'temperature_c': 25.6, 'windspeed_kmh': 16.7, 'winddirection_deg': 30, 'is_day': 1, 'weathercode': 55}
+2026-12-18 03:22:01,683 - __main__ - INFO - Weather record inserted into Neon successfully
